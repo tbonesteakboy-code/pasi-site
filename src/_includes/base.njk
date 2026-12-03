@@ -35,7 +35,7 @@
     <nav class="top-nav" aria-label="Main">
       <a href="/#how">How it works</a>
       <a href="/security/"{% if page.url == "/security/" %} aria-current="page"{% endif %}>Security</a>
-      <a href="/notes/"{% if page.url.startsWith("/notes/") %} aria-current="page"{% endif %}>Notes</a>
+      <a href="/notes/"{% if page.url == "/notes/" %} aria-current="page"{% elif page.url.startsWith("/notes/") %} aria-current="true"{% endif %}>Notes</a>
       <a href="/founding-firms/"{% if page.url == "/founding-firms/" %} aria-current="page"{% endif %}>Founding firms</a>
       <a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
     </nav>
@@ -48,7 +48,7 @@
         <nav class="menu-panel" aria-label="Main">
           <a href="/#how">How it works</a>
           <a href="/security/"{% if page.url == "/security/" %} aria-current="page"{% endif %}>Security</a>
-      <a href="/notes/"{% if page.url.startsWith("/notes/") %} aria-current="page"{% endif %}>Notes</a>
+      <a href="/notes/"{% if page.url == "/notes/" %} aria-current="page"{% elif page.url.startsWith("/notes/") %} aria-current="true"{% endif %}>Notes</a>
           <a href="/founding-firms/"{% if page.url == "/founding-firms/" %} aria-current="page"{% endif %}>Founding firms</a>
           <a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
           <a href="{{ site.appUrl }}">Sign in to DossierIQ</a>
