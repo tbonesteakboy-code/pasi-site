@@ -8,7 +8,11 @@ disclaimer: "General information, not legal advice or a statement that any metho
 ---
 Bank statements, IDs and tax returns are among the most sensitive documents a law office handles. They also travel as plain email attachments every day.
 
+## What's wrong with attachments
+
 An attachment is a copy that can sit in several inboxes for years. It usually has no expiry and no reliable record of who opened it, and you can't take it back. If a family member forwards it, you won't know. If the wrong address was typed, you find out later.
+
+## A safer pattern
 
 A better pattern is simple: **send a link, not a file.**
 
@@ -36,6 +40,8 @@ A better pattern is simple: **send a link, not a file.**
 </figure>
 
 None of this is magic. A recipient can still photograph a screen. A link is only as safe as the email address you send it to. What changes is that "we emailed it" becomes "we shared it, and here is who opened it and what they downloaded, and when."
+
+## Habits, and your duty
 
 Two habits matter as much as the tool:
 

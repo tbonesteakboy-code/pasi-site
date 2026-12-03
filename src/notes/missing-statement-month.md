@@ -11,9 +11,13 @@ savings: "oooooooooooooooooooooooooooooooooooooooonnnnnnnnnnnnnnnnnnnn"
 ---
 A Medicaid application for long-term care asks you to show where a client's money went. Pennsylvania reviews transfers made in the 60 months before the application, and the county office can ask for proof of assets over that period, so offices often gather up to five years of statements for every account. The caseworker decides what is needed for a given case.
 
+## Why one month matters
+
 Offices tell us the same story. The shoebox arrives. Someone scans it, renames the files, and makes a folder for each account. Weeks later a caseworker asks for a month that isn't there, and the family has to go looking again, now with a deadline running. If the county office asks for proof and it doesn't arrive, the application can be pended and, if the proof still isn't provided, denied. The notice says what is needed and by when, so read it for the date. Meanwhile everyone is chasing a single page.
 
 The problem usually isn't scanning. It's that nobody can see, at a glance, which months of which account are still missing. A folder of files doesn't show gaps. You open them one by one, and statements rarely line up neatly. A printout can cover three months, a quarterly statement covers its quarter, and an account that was closed has no statements after its closing date, although you will usually still need the closing statement and a record of where the money went. How a caseworker counts them is the caseworker's decision, so ask.
+
+## What a coverage view shows
 
 Here is what a coverage view can do, and what DossierIQ's does. Picture sixty small boxes for each account, one per month. Each box is one of four things: on file, to review, missing, or not due. In DossierIQ, a statement that covers three months fills three boxes, and a closing statement means nothing is due after it for that account. That is how our view counts, not a rule from the county office. Now the paralegal sees the gaps on day one, grouped by account, instead of after the caseworker finds them.
 
@@ -37,6 +41,8 @@ Here is what a coverage view can do, and what DossierIQ's does. Picture sixty sm
   </div>
   <figcaption>Illustration with fictional data: two accounts as DossierIQ's statement coverage shows them.</figcaption>
 </figure>
+
+## Habits that help
 
 A few habits help in any office, with or without software:
 
