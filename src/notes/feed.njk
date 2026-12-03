@@ -1,0 +1,27 @@
+---
+permalink: /notes/feed.xml
+layout: null
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Notes from PASI</title>
+  <subtitle>Short, practical notes for elder law and estate offices. General information, not legal advice.</subtitle>
+  <link href="{{ site.url }}/notes/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="{{ site.url }}/notes/" rel="alternate" type="text/html"/>
+  <id>{{ site.url }}/notes/</id>
+  <updated>{{ collections.notes[0].date | dateIso }}</updated>
+  <author><name>PASI</name></author>
+  <icon>{{ site.url }}/favicon.svg</icon>
+  {%- for post in collections.notes %}
+  <entry>
+    <title>{{ post.data.title | escape }}</title>
+    <link href="{{ site.url }}{{ post.url }}" rel="alternate" type="text/html"/>
+    <id>{{ site.url }}{{ post.url }}</id>
+    <published>{{ post.date | dateIso }}</published>
+    <updated>{{ post.date | dateIso }}</updated>
+    <summary>{{ post.data.dek | escape }}</summary>
+    <content type="html">{{ post.content | absoluteUrls(site.url) | escape }}</content>
+  </entry>
+  {%- endfor %}
+</feed>

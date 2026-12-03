@@ -112,7 +112,7 @@ savings: "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo"
     <div>
       <p class="step">2. Check</p>
       <h3>See the whole look-back at a glance.</h3>
-      <p>Each matter type has a checklist of the documents that matter most. DossierIQ shows what's on file, what's missing, and statement coverage month by month for the look-back, and your staff confirm each match.</p>
+      <p>Each matter type has a checklist of the documents that matter most. DossierIQ shows what's on file, what's missing, and statement coverage month by month for the look-back. Clear matches count right away; doubtful ones wait for your staff, who can set aside any match.</p>
     </div>
     <div class="moment" role="img" aria-label="Statement coverage for two fictional bank accounts over 60 months: one complete, one with missing months.">
       <div class="card" aria-hidden="true">
@@ -142,7 +142,7 @@ savings: "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo"
         <p class="card-label">Custody log</p>
         <ol class="log">
           <li><span>Code verified</span><span>Nov 12, 10:04</span></li>
-          <li><span>Viewed 2026-03-31 Estate Account Statement</span><span>10:05</span></li>
+          <li><span>File list viewed</span><span>10:05</span></li>
           <li><span>Downloaded 2026-03-31 Estate Account Statement</span><span>10:06</span></li>
         </ol>
       </div>
@@ -219,6 +219,17 @@ savings: "oooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo"
   <p class="more"><a href="/security/">Read more about security</a></p>
 </section>
 
+{%- if collections.notes.length %}
+<section class="section wrap" id="notes" aria-labelledby="notes-h">
+  <h2 id="notes-h">Notes</h2>
+  <ol class="note-list">
+    {%- for post in collections.notes.slice(0, 3) %}
+    <li><time datetime="{{ post.date | dateDay }}">{{ post.date | dateMonth }}</time><div><a href="{{ post.url }}">{{ post.data.title }}</a><p>{{ post.data.dek }}</p></div></li>
+    {%- endfor %}
+  </ol>
+  <p class="more"><a href="/notes/">All notes</a></p>
+</section>
+{% endif %}
 <section class="band" id="founding" aria-labelledby="founding-h">
   <div class="wrap">
     <div class="band-rule"></div>

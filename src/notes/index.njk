@@ -1,0 +1,27 @@
+---
+layout: base.njk
+title: "Notes | PASI"
+description: "Short, practical notes for elder law and estate offices: the Medicaid look-back, gathering records, and sharing them safely. General information, not legal advice."
+ogType: website
+pagination:
+  data: collections.notes
+  size: 20
+  alias: posts
+permalink: "/notes/{% if pagination.pageNumber > 0 %}page-{{ pagination.pageNumber + 1 }}/{% endif %}"
+---
+<div class="page wrap">
+  <h1>Notes</h1>
+  <p class="page-lead">Short, practical notes for elder law and estate offices: the Medicaid look-back, gathering records, and sharing them safely. General information, not legal advice.</p>
+  <ol class="note-list">
+    {%- for post in posts %}
+    <li><time datetime="{{ post.date | dateDay }}">{{ post.date | dateMonth }}</time><div><a href="{{ post.url }}">{{ post.data.title }}</a><p>{{ post.data.dek }}</p></div></li>
+    {%- endfor %}
+  </ol>
+  {%- if pagination.href.previous or pagination.href.next %}
+  <nav class="pager" aria-label="More pages of notes">
+    {%- if pagination.href.previous %}<a href="{{ pagination.href.previous }}">Newer notes</a>{% endif %}
+    {%- if pagination.href.next %}<a href="{{ pagination.href.next }}">Older notes</a>{% endif %}
+  </nav>
+  {%- endif %}
+  <p class="feed-link"><a href="/notes/feed.xml">Follow by RSS</a></p>
+</div>
