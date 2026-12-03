@@ -1,7 +1,7 @@
 ---
 title: "Stop emailing bank statements: what a secure, logged alternative looks like"
 dek: "An attachment is a copy you can't track or take back. A link can expire and keep a record."
-description: "Bank statements, IDs and tax returns travel by plain email every day. Here is a safer pattern for law offices: expiring links, one-time codes, and a log of who opened what."
+description: "Bank statements, IDs and tax returns travel by plain email every day. Here is a safer pattern for law offices: expiring links, one-time codes, and a log of who opened the share and what they downloaded."
 date: 2026-12-03
 how: "DossierIQ's Clean Room does this: you pick the documents, set an expiry, and send; the recipient verifies with a one-time code; every access and download goes into the custody log. If you'd like to try it on a fictional matter, we're taking a small number of founding firms for a free pilot."
 disclaimer: "General information, not legal advice or a statement that any method satisfies a professional obligation."
