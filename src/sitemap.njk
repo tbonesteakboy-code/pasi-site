@@ -4,7 +4,10 @@ eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-{%- for p in ["/", "/founding-firms/", "/security/", "/about/"] %}
+{%- for p in ["/", "/founding-firms/", "/security/", "/about/", "/notes/"] %}
   <url><loc>{{ site.url }}{{ p }}</loc></url>
+{%- endfor %}
+{%- for post in collections.notes %}
+  <url><loc>{{ site.url }}{{ post.url }}</loc><lastmod>{{ post.date | dateDay }}</lastmod></url>
 {%- endfor %}
 </urlset>

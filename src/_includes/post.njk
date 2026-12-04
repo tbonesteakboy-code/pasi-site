@@ -1,0 +1,30 @@
+---
+layout: base.njk
+---
+{# A Note: one 680 px reading column (Designer's template, pasi-site-plan-design.md). No hero photo; figures are drawn product moments with fictional data. #}
+<article class="post wrap">
+  <p class="crumbs"><a href="/notes/">Notes</a></p>
+  <h1>{{ title }}</h1>
+  <p class="dek">{{ dek }}</p>
+  <p class="by"><span>PASI</span><time datetime="{{ page.date | dateDay }}">{{ page.date | dateLong }}</time><span>{{ content | readingTime }} minute read</span></p>
+  <div class="post-body">
+{{ content | safe }}
+  </div>
+  <footer class="post-end">
+    <section class="post-how" aria-labelledby="how-h">
+      <h2 id="how-h">How DossierIQ helps</h2>
+      <p>{{ how }}</p>
+      <p class="how-cta"><a class="btn btn-primary" href="/founding-firms/#apply">Become a founding firm</a></p>
+    </section>
+    <p class="disc">{{ disclaimer }}</p>
+    {%- set others = [] %}
+    {%- for post in collections.notes %}{% if post.url != page.url and others.length < 3 %}{% set others = (others.push(post), others) %}{% endif %}{% endfor %}
+    <nav class="more-notes" aria-label="More notes">
+      <p>More notes</p>
+      {%- for post in others %}
+      <a href="{{ post.url }}">{{ post.data.title }}</a>
+      {%- endfor %}
+      <a href="/notes/">All notes</a>
+    </nav>
+  </footer>
+</article>
